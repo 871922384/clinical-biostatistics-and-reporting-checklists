@@ -1,0 +1,31 @@
+{
+  "generated": "2026-12-12",
+  "sitemap_url_count": 62340,
+  "hosts": [
+    "jikeyan.cn",
+    "global.jikeyan.cn"
+  ],
+  "note": "Normalized path set from Astro dist sitemap-1..3.xml; global.jikeyan.cn is a path-identical mirror.",
+  "sources": {
+    "clinical-biostatistics-decision-tree.json": {
+      "sha256": "07216e495d3829f975ed8d1b2dc4dbff034b8d8567a7b545b53b81ac6a8e2f71",
+      "bytes": 46722
+    },
+    "clinical-reporting-checklists.json": {
+      "sha256": "a31621b08ff10658a7ed67353d31ad0649d8312711f6d632cd5a835f8538dd45",
+      "bytes": 45246
+    },
+    "clinical-research-glossary-120.json": {
+      "sha256": "481764196758de33276498db49b4f9a2c7cf93d921e8c880c96c5cd15c68baa4",
+      "bytes": 208139
+    },
+    "sci-medical-phrasebank-bilingual.jsonl": {
+      "sha256": "83743a1d7fed597651bc87b34bc1d5ed830f1e88be10050c124d2cd83905c689",
+      "bytes": 35124
+    },
+    "study-protocol-blueprints.json": {
+      "sha256": "6696c954fea72cac6081f12a143c87d55fd3d74ae567cdd7f7875fd92ab8e135",
+      "bytes": 43264
+    }
+  }
+}

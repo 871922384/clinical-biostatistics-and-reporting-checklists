@@ -1,0 +1,3061 @@
+{
+  "name": "clinical-reporting-checklists",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "generated_by": "scripts/build_library.py",
+  "standard_count": 6,
+  "item_count": 204,
+  "source_note": "English item wording paraphrases the published EQUATOR statements; consult the official statement for authoritative wording.",
+  "standards": [
+    {
+      "id": "CONSORT",
+      "slug": "consort",
+      "name": "CONSORT 2010 (Consolidated Standards of Reporting Trials)",
+      "version": "2010",
+      "scope": "Randomised controlled trials",
+      "official_url": "https://www.equator-network.org/reporting-guidelines/consort/",
+      "item_count": 37,
+      "links": {
+        "zh": "https://jikeyan.cn/checklists/consort/",
+        "en": "https://global.jikeyan.cn/en/checklists/consort/"
+      },
+      "sections": [
+        {
+          "name": "Title and abstract",
+          "name_zh": "标题与摘要",
+          "item_count": 2,
+          "items": [
+            {
+              "number": "1a",
+              "section": "Title and abstract",
+              "section_zh": "标题与摘要",
+              "requirement_en": "Identification as a randomised trial in the title.",
+              "requirement_zh": "标题中明确标识为随机对照试验。",
+              "review_focus_en": "Check that the title identifies the design with a recognised term, not a vague label.",
+              "review_focus_zh": "标题应使用公认术语标明研究设计，避免模糊表述。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "1b",
+              "section": "Title and abstract",
+              "section_zh": "标题与摘要",
+              "requirement_en": "Structured summary of trial design, methods, results and conclusions; CONSORT for abstracts guidance applies.",
+              "requirement_zh": "提供结构式摘要，概述试验设计、方法、结果与结论；参照 CONSORT 摘要规范。",
+              "review_focus_en": "Verify the abstract reports design, methods, results and conclusions with the same numbers as the main text.",
+              "review_focus_zh": "核对摘要是否覆盖设计、方法、结果与结论，且数字与正文一致。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Introduction",
+          "name_zh": "引言",
+          "item_count": 2,
+          "items": [
+            {
+              "number": "2a",
+              "section": "Introduction",
+              "section_zh": "引言",
+              "requirement_en": "Scientific background and explanation of rationale.",
+              "requirement_zh": "阐述科学背景并说明研究理由。",
+              "review_focus_en": "Check that the rationale names a specific evidence gap rather than a generic burden statement.",
+              "review_focus_zh": "核对研究理由是否指向具体证据缺口，避免泛泛陈述疾病负担。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "2b",
+              "section": "Introduction",
+              "section_zh": "引言",
+              "requirement_en": "Specific objectives or hypotheses.",
+              "requirement_zh": "陈述具体研究目的或假设。",
+              "review_focus_en": "Check that the objective is specific, testable and matched to the primary analysis.",
+              "review_focus_zh": "核对研究目的是否具体、可检验，并与主要分析一一对应。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Methods",
+          "name_zh": "方法",
+          "item_count": 17,
+          "items": [
+            {
+              "number": "3a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Description of trial design (such as parallel, factorial), including allocation ratio.",
+              "requirement_zh": "描述试验设计（如平行、析因）及分配比例。",
+              "review_focus_en": "Confirm the design is named, justified and consistent with the stated objective.",
+              "review_focus_zh": "核对设计是否明确命名、有理由，并与研究目的匹配。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "3b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Important changes to methods after trial commencement (such as eligibility criteria), with reasons.",
+              "requirement_zh": "说明试验开始后方法的重要变更（如纳入标准）及原因。",
+              "review_focus_en": "Check that eligibility criteria are operational, reproducible and applied before allocation or sampling.",
+              "review_focus_zh": "纳入排除标准应可操作、可复现，并在分配或抽样前应用。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "4a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Eligibility criteria for participants.",
+              "requirement_zh": "给出受试者的纳入与排除标准。",
+              "review_focus_en": "Check that eligibility criteria are operational, reproducible and applied before allocation or sampling.",
+              "review_focus_zh": "纳入排除标准应可操作、可复现，并在分配或抽样前应用。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "4b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Settings and locations where the data were collected.",
+              "requirement_zh": "说明数据收集的场所与地点。",
+              "review_focus_en": "Verify setting, recruitment window and follow-up dates are explicit enough to judge transportability.",
+              "review_focus_zh": "核对场所、招募窗口与随访日期，确保读者可判断结果的可迁移性。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "5",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Interventions for each group with sufficient detail to allow replication, including how and when they were actually administered.",
+              "requirement_zh": "描述各组干预措施，细节足以复现，包括实际给药方式与时间。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "6a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Completely defined prespecified primary and secondary outcome measures, including how and when they were assessed.",
+              "requirement_zh": "完整定义预设的主要与次要结局指标，包括评估方式与时间。",
+              "review_focus_en": "Check that outcomes, assessment timing and adjudication are defined before results are reported.",
+              "review_focus_zh": "核对结局、评估时点与判定方式是否在报告结果前已定义。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "6b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Any changes to trial outcomes after the trial commenced, with reasons.",
+              "requirement_zh": "说明试验开始后结局指标的变更及原因。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "7a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "How sample size was determined.",
+              "requirement_zh": "说明样本量的确定方法。",
+              "review_focus_en": "Confirm the sample-size inputs (effect, alpha, power, variability, dropout) are all reported and reproducible.",
+              "review_focus_zh": "确认样本量参数（效应、α、把握度、变异、脱落）齐全且可复算，不能只给最终例数。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "7b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "When applicable, explanation of any interim analyses and stopping guidelines.",
+              "requirement_zh": "如适用，说明期中分析与终止规则。",
+              "review_focus_en": "Check whether the eligible population and setting support the claimed generalisability.",
+              "review_focus_zh": "核对目标人群与研究场所是否支持所声称的推广性，避免过度外推。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "8a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Method used to generate the random allocation sequence.",
+              "requirement_zh": "说明随机分配序列的生成方法。",
+              "review_focus_en": "Verify the sequence-generation method, any restriction (blocking, stratification) and who performed it.",
+              "review_focus_zh": "核对序列生成方法、限制条件（区组、分层）及实施者，避免仅以“随机”二字带过。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "8b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Type of randomisation; details of any restriction (such as blocking and block size).",
+              "requirement_zh": "说明随机化类型及限制细节（如区组与区组大小）。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "9",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Mechanism used to implement the random allocation sequence (such as sequentially numbered containers), describing any steps taken to conceal the sequence until interventions were assigned.",
+              "requirement_zh": "说明随机分配序列的实施机制（如顺序编号容器），以及在分配干预前隐藏序列的步骤。",
+              "review_focus_en": "Show that allocation concealment is reported separately from sequence generation, and name the mechanism.",
+              "review_focus_zh": "分配隐藏应与序列生成分开描述，并写明具体机制，不能只写“随机分组”。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "10",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Who generated the allocation sequence, who enrolled participants, and who assigned participants to interventions.",
+              "requirement_zh": "说明谁生成分配序列、谁招募受试者、谁将受试者分配到干预组。",
+              "review_focus_en": "Verify the sequence-generation method, any restriction (blocking, stratification) and who performed it.",
+              "review_focus_zh": "核对序列生成方法、限制条件（区组、分层）及实施者，避免仅以“随机”二字带过。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "11a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "If done, who was blinded after assignment to interventions (for example participants, care providers, those assessing outcomes) and how.",
+              "requirement_zh": "如实施盲法，说明分配后对谁设盲（如受试者、照护者、结局评估者）及设盲方式。",
+              "review_focus_en": "Check who was blinded after assignment, how blinding was maintained and whether blinding was broken.",
+              "review_focus_zh": "核对分配后对谁设盲、如何维持盲法以及是否破盲，避免笼统写“双盲”。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "11b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "If relevant, description of the similarity of interventions.",
+              "requirement_zh": "如相关，描述各组干预措施的相似性。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "12a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Statistical methods used to compare groups for primary and secondary outcomes.",
+              "requirement_zh": "说明比较各组主要与次要结局所用的统计方法。",
+              "review_focus_en": "Verify that every reported estimate can be traced to a named statistical method and model.",
+              "review_focus_zh": "核对每个报告估计是否都能对应到明确的统计方法与模型。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "12b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Methods for additional analyses, such as subgroup analyses and adjusted analyses.",
+              "requirement_zh": "说明附加分析（如亚组分析与校正分析）的方法。",
+              "review_focus_en": "Distinguish prespecified from exploratory subgroup analyses and report interaction tests, not within-subgroup P values alone.",
+              "review_focus_zh": "区分预设与探索性亚组，报告交互作用检验，不能只报各组内 P 值。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Results",
+          "name_zh": "结果",
+          "item_count": 10,
+          "items": [
+            {
+              "number": "13a",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "For each group, the numbers of participants who were randomly assigned, received intended treatment, and were analysed for the primary outcome.",
+              "requirement_zh": "报告各组随机分配、接受预期治疗及纳入主要结局分析的人数。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "13b",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "For each group, losses and exclusions after randomisation, together with reasons.",
+              "requirement_zh": "报告各组随机化后的失访与排除人数及原因。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "14a",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Dates defining the periods of recruitment and follow-up.",
+              "requirement_zh": "给出界定招募期与随访期的日期。",
+              "review_focus_en": "Verify setting, recruitment window and follow-up dates are explicit enough to judge transportability.",
+              "review_focus_zh": "核对场所、招募窗口与随访日期，确保读者可判断结果的可迁移性。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "14b",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Why the trial ended or was stopped.",
+              "requirement_zh": "说明试验结束或提前终止的原因。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "15",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "A table showing baseline demographic and clinical characteristics for each group.",
+              "requirement_zh": "提供各组基线人口学与临床特征表。",
+              "review_focus_en": "Check baseline balance, denominators and whether standardised differences are reported for key confounders.",
+              "review_focus_zh": "核对基线均衡性、分母，以及关键混杂因素是否报告标准化差异。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "16",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "For each group, number of participants (denominator) included in each analysis and whether the analysis was by original assigned groups.",
+              "requirement_zh": "报告各分析纳入的受试者人数（分母），以及是否按原分配组进行分析。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "17a",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "For each primary and secondary outcome, results for each group, the estimated effect size and its precision (such as 95% confidence interval).",
+              "requirement_zh": "报告各主要与次要结局的组间结果、效应量估计及其精确度（如 95% CI）。",
+              "review_focus_en": "Require an effect estimate with a 95% CI and a stated denominator, not only a P value.",
+              "review_focus_zh": "要求给出效应估计与 95% CI 及明确分母，不能只报 P 值。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "17b",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "For binary outcomes, presentation of both absolute and relative effect sizes is recommended.",
+              "requirement_zh": "二分类结局建议同时报告绝对与相对效应量。",
+              "review_focus_en": "Require an effect estimate with a 95% CI and a stated denominator, not only a P value.",
+              "review_focus_zh": "要求给出效应估计与 95% CI 及明确分母，不能只报 P 值。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "18",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Results of any other analyses performed, including subgroup and adjusted analyses, distinguishing prespecified from exploratory.",
+              "requirement_zh": "报告其他分析结果，包括亚组与校正分析，并区分预设与探索性分析。",
+              "review_focus_en": "Distinguish prespecified from exploratory subgroup analyses and report interaction tests, not within-subgroup P values alone.",
+              "review_focus_zh": "区分预设与探索性亚组，报告交互作用检验，不能只报各组内 P 值。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "19",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "All important harms or unintended effects in each group.",
+              "requirement_zh": "报告各组所有重要不良事件或非预期效应。",
+              "review_focus_en": "Check that harms are reported per group with denominators, severity and relation to the intervention.",
+              "review_focus_zh": "核对不良事件是否按组、按分母、按严重程度及与干预的关系完整报告。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Discussion",
+          "name_zh": "讨论",
+          "item_count": 3,
+          "items": [
+            {
+              "number": "20",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Trial limitations, addressing sources of potential bias, imprecision and, if relevant, multiplicity of analyses.",
+              "requirement_zh": "讨论试验局限性，包括潜在偏倚来源、不精确性以及多重分析问题。",
+              "review_focus_en": "Require limitations to address direction and magnitude of bias, not a generic list.",
+              "review_focus_zh": "局限性应说明偏倚的方向与大小，避免套话式罗列。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "21",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Generalisability (external validity, applicability) of the trial findings.",
+              "requirement_zh": "讨论试验结果的推广性（外部真实性、适用性）。",
+              "review_focus_en": "Check whether the eligible population and setting support the claimed generalisability.",
+              "review_focus_zh": "核对目标人群与研究场所是否支持所声称的推广性，避免过度外推。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "22",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Interpretation consistent with results, balancing benefits and harms, and considering other relevant evidence.",
+              "requirement_zh": "解读应与结果一致，权衡获益与风险，并考虑其他相关证据。",
+              "review_focus_en": "Check that harms are reported per group with denominators, severity and relation to the intervention.",
+              "review_focus_zh": "核对不良事件是否按组、按分母、按严重程度及与干预的关系完整报告。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Other information",
+          "name_zh": "其他信息",
+          "item_count": 3,
+          "items": [
+            {
+              "number": "23",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Registration number and name of trial registry.",
+              "requirement_zh": "提供试验注册号与注册机构名称。",
+              "review_focus_en": "Confirm the registration number, registry name and whether the registry entry matches the reported methods.",
+              "review_focus_zh": "确认注册号、注册机构，并核对注册记录与论文方法是否一致。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "24",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Where the full trial protocol can be accessed, if available.",
+              "requirement_zh": "如可获得，说明完整试验方案的获取途径。",
+              "review_focus_en": "State where the full protocol (and statistical analysis plan) can be accessed and note any deviations.",
+              "review_focus_zh": "说明完整方案与统计分析计划的获取途径，并交代与方案的偏离。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            },
+            {
+              "number": "25",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Sources of funding and other support, and role of funders.",
+              "requirement_zh": "说明资助与其他支持来源，以及资助者的角色。",
+              "review_focus_en": "Verify funding sources, grant identifiers where allowed and the funder's role in design, analysis and reporting.",
+              "review_focus_zh": "核对资助来源、资助者角色及其对设计、分析与报告的影响。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/consort/",
+                "en": "https://global.jikeyan.cn/en/checklists/consort/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "STROBE",
+      "slug": "strobe",
+      "name": "STROBE (Strengthening the Reporting of Observational Studies in Epidemiology)",
+      "version": "2007 (v4, 2023 checklist wording)",
+      "scope": "Cohort, case-control and cross-sectional studies",
+      "official_url": "https://www.equator-network.org/reporting-guidelines/strobe/",
+      "item_count": 33,
+      "links": {
+        "zh": "https://jikeyan.cn/checklists/strobe/",
+        "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+      },
+      "sections": [
+        {
+          "name": "Title and abstract",
+          "name_zh": "标题与摘要",
+          "item_count": 1,
+          "items": [
+            {
+              "number": "1",
+              "section": "Title and abstract",
+              "section_zh": "标题与摘要",
+              "requirement_en": "Indicate the study design with a commonly used term in the title or the abstract; provide an informative and balanced summary in the abstract.",
+              "requirement_zh": "在标题或摘要中用通用术语标明研究设计；摘要提供信息充分且平衡的总结。",
+              "review_focus_en": "Check that the title and abstract identify the design and agree with the main text.",
+              "review_focus_zh": "核对标题与摘要是否标明设计，并与正文一致。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Introduction",
+          "name_zh": "引言",
+          "item_count": 2,
+          "items": [
+            {
+              "number": "2",
+              "section": "Introduction",
+              "section_zh": "引言",
+              "requirement_en": "Explain the scientific background and rationale for the investigation being reported.",
+              "requirement_zh": "解释所报告研究的科学背景与理由。",
+              "review_focus_en": "Check that the rationale names a specific evidence gap rather than a generic burden statement.",
+              "review_focus_zh": "核对研究理由是否指向具体证据缺口，避免泛泛陈述疾病负担。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "3",
+              "section": "Introduction",
+              "section_zh": "引言",
+              "requirement_en": "State specific objectives, including any prespecified hypotheses.",
+              "requirement_zh": "陈述具体研究目的，包括任何预设假设。",
+              "review_focus_en": "Check that the objective is specific, testable and matched to the primary analysis.",
+              "review_focus_zh": "核对研究目的是否具体、可检验，并与主要分析一一对应。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Methods",
+          "name_zh": "方法",
+          "item_count": 14,
+          "items": [
+            {
+              "number": "4",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Present key elements of study design early in the paper.",
+              "requirement_zh": "在论文前部给出研究设计的关键要素。",
+              "review_focus_en": "Confirm the design is named, justified and consistent with the stated objective.",
+              "review_focus_zh": "核对设计是否明确命名、有理由，并与研究目的匹配。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "5",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe the setting, locations and relevant dates, including periods of recruitment, exposure, follow-up and data collection.",
+              "requirement_zh": "描述研究场所、地点与相关日期，包括招募、暴露、随访与数据收集期。",
+              "review_focus_en": "Verify setting, recruitment window and follow-up dates are explicit enough to judge transportability.",
+              "review_focus_zh": "核对场所、招募窗口与随访日期，确保读者可判断结果的可迁移性。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "6a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Give the eligibility criteria, and the sources and methods of selection of participants; describe methods of follow-up (cohort) or case/ascertainment and control selection (case-control).",
+              "requirement_zh": "给出纳入排除标准、受试者来源与选择方法；描述随访方法（队列）或病例确定与对照选择方法（病例对照）。",
+              "review_focus_en": "Check that eligibility criteria are operational, reproducible and applied before allocation or sampling.",
+              "review_focus_zh": "纳入排除标准应可操作、可复现，并在分配或抽样前应用。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "6b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "For matched studies, give matching criteria and number of exposed and unexposed (cohort) or number of controls per case (case-control).",
+              "requirement_zh": "匹配研究应给出匹配标准及暴露组与非暴露组人数（队列）或每个病例的对照数（病例对照）。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "7",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Clearly define all outcomes, exposures, predictors, potential confounders and effect modifiers, including diagnostic criteria.",
+              "requirement_zh": "清晰定义所有结局、暴露、预测因子、潜在混杂因素与效应修饰因素，包括诊断标准。",
+              "review_focus_en": "Check that outcomes, assessment timing and adjudication are defined before results are reported.",
+              "review_focus_zh": "核对结局、评估时点与判定方式是否在报告结果前已定义。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "8",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "For each variable of interest, give sources of data and details of methods of assessment (measurement); describe comparability of assessment methods if there is more than one group.",
+              "requirement_zh": "对每个关注变量说明数据来源与测量方法细节；若有多组，描述测量方法的可比性。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "9",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe any efforts to address potential sources of bias.",
+              "requirement_zh": "描述为处理潜在偏倚来源所做的努力。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "10",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Explain how the study size was arrived at.",
+              "requirement_zh": "解释研究样本量的确定过程。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "11",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Explain how quantitative variables were handled in the analyses; if applicable, describe which groupings were chosen and why.",
+              "requirement_zh": "解释分析中如何处理定量变量；如适用，说明分组方式及理由。",
+              "review_focus_en": "Check whether the eligible population and setting support the claimed generalisability.",
+              "review_focus_zh": "核对目标人群与研究场所是否支持所声称的推广性，避免过度外推。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "12a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe all statistical methods, including those used to control for confounding.",
+              "requirement_zh": "描述所有统计方法，包括控制混杂的方法。",
+              "review_focus_en": "Verify that every reported estimate can be traced to a named statistical method and model.",
+              "review_focus_zh": "核对每个报告估计是否都能对应到明确的统计方法与模型。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "12b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe any methods used to examine subgroups and interactions.",
+              "requirement_zh": "描述检查亚组与交互作用的方法。",
+              "review_focus_en": "Distinguish prespecified from exploratory subgroup analyses and report interaction tests, not within-subgroup P values alone.",
+              "review_focus_zh": "区分预设与探索性亚组，报告交互作用检验，不能只报各组内 P 值。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "12c",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Explain how missing data were addressed.",
+              "requirement_zh": "解释缺失数据的处理方式。",
+              "review_focus_en": "Check the amount of missing data, the assumed mechanism and the handling method (complete case, MI, weighting).",
+              "review_focus_zh": "核对缺失比例、假设机制与处理方法（完整病例、多重插补、加权），并做敏感性分析。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "12d",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "If applicable, describe analytical methods taking account of sampling strategy, matching, or complex survey design.",
+              "requirement_zh": "如适用，描述考虑抽样策略、匹配或复杂抽样设计的方法。",
+              "review_focus_en": "Check whether the eligible population and setting support the claimed generalisability.",
+              "review_focus_zh": "核对目标人群与研究场所是否支持所声称的推广性，避免过度外推。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "12e",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe any sensitivity analyses.",
+              "requirement_zh": "描述所进行的敏感性分析。",
+              "review_focus_en": "Verify that sensitivity analyses are prespecified, justified and reported with the same effect measure.",
+              "review_focus_zh": "确认敏感性分析为预设、有理由，并与主分析使用同一效应量口径。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Results",
+          "name_zh": "结果",
+          "item_count": 11,
+          "items": [
+            {
+              "number": "13a",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Report numbers of individuals at each stage of study (e.g. potentially eligible, examined for eligibility, confirmed eligible, included, completing follow-up, analysed); consider use of a flow diagram.",
+              "requirement_zh": "报告研究各阶段的个体数量（如潜在合格、接受资格评估、确认合格、纳入、完成随访、纳入分析），并考虑使用流程图。",
+              "review_focus_en": "Reconcile every number in the flow diagram with the tables; unexplained attrition is a common revision request.",
+              "review_focus_zh": "流程图各节点人数应与表格完全对账，无法解释的失访常被审稿人要求补充。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "13b",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Give reasons for non-participation at each stage.",
+              "requirement_zh": "给出各阶段未参与的原因。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "13c",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Consider use of a flow diagram.",
+              "requirement_zh": "考虑使用流程图呈现受试者流程。",
+              "review_focus_en": "Reconcile every number in the flow diagram with the tables; unexplained attrition is a common revision request.",
+              "review_focus_zh": "流程图各节点人数应与表格完全对账，无法解释的失访常被审稿人要求补充。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "14a",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Give characteristics of study participants (e.g. demographic, clinical, social) and information on exposures and potential confounders.",
+              "requirement_zh": "给出研究对象特征（如人口学、临床、社会）以及暴露与潜在混杂因素信息。",
+              "review_focus_en": "Check baseline balance, denominators and whether standardised differences are reported for key confounders.",
+              "review_focus_zh": "核对基线均衡性、分母，以及关键混杂因素是否报告标准化差异。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "14b",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Indicate number of participants with missing data for each variable of interest.",
+              "requirement_zh": "指出每个关注变量的缺失数据人数。",
+              "review_focus_en": "Check the amount of missing data, the assumed mechanism and the handling method (complete case, MI, weighting).",
+              "review_focus_zh": "核对缺失比例、假设机制与处理方法（完整病例、多重插补、加权），并做敏感性分析。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "14c",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Summarise follow-up time (e.g. average and total amount) for cohort studies.",
+              "requirement_zh": "总结队列研究的随访时间（如平均与总随访量）。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "15",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Report numbers of outcome events or summary measures over time (cohort).",
+              "requirement_zh": "报告结局事件数或随时间变化的汇总指标（队列研究）。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "16a",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Give unadjusted estimates and, if applicable, confounder-adjusted estimates and their precision (e.g. 95% CI); make clear which confounders were adjusted for and why.",
+              "requirement_zh": "给出未校正估计值；如适用，给出混杂校正估计值及精确度（如 95% CI），并说明校正了哪些混杂因素及理由。",
+              "review_focus_en": "Check whether the eligible population and setting support the claimed generalisability.",
+              "review_focus_zh": "核对目标人群与研究场所是否支持所声称的推广性，避免过度外推。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "16b",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Report category boundaries when continuous variables were categorised.",
+              "requirement_zh": "连续变量分组时报告分组界值。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "16c",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "If relevant, consider translating estimates of relative risk into absolute risk for a meaningful time period.",
+              "requirement_zh": "如相关，考虑在合理时间窗内将相对风险估计转换为绝对风险。",
+              "review_focus_en": "Require an effect estimate with a 95% CI and a stated denominator, not only a P value.",
+              "review_focus_zh": "要求给出效应估计与 95% CI 及明确分母，不能只报 P 值。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "17",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Report other analyses done (e.g. subgroup, interaction and sensitivity analyses).",
+              "requirement_zh": "报告所进行的其他分析（如亚组、交互与敏感性分析）。",
+              "review_focus_en": "Verify that sensitivity analyses are prespecified, justified and reported with the same effect measure.",
+              "review_focus_zh": "确认敏感性分析为预设、有理由，并与主分析使用同一效应量口径。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Discussion",
+          "name_zh": "讨论",
+          "item_count": 4,
+          "items": [
+            {
+              "number": "18",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Summarise key results with reference to study objectives.",
+              "requirement_zh": "结合研究目的总结主要结果。",
+              "review_focus_en": "Check that the objective is specific, testable and matched to the primary analysis.",
+              "review_focus_zh": "核对研究目的是否具体、可检验，并与主要分析一一对应。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "19",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Discuss limitations of the study, taking into account sources of potential bias or imprecision; discuss both direction and magnitude of any potential bias.",
+              "requirement_zh": "讨论研究局限性，考虑潜在偏倚或不精确性来源，并讨论潜在偏倚的方向与大小。",
+              "review_focus_en": "Require limitations to address direction and magnitude of bias, not a generic list.",
+              "review_focus_zh": "局限性应说明偏倚的方向与大小，避免套话式罗列。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "20",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Give a cautious overall interpretation of results considering objectives, limitations, multiplicity of analyses, results from similar studies and other relevant evidence.",
+              "requirement_zh": "结合研究目的、局限性、多重分析、同类研究结果与其他相关证据，对结果作谨慎的总体解读。",
+              "review_focus_en": "Require limitations to address direction and magnitude of bias, not a generic list.",
+              "review_focus_zh": "局限性应说明偏倚的方向与大小，避免套话式罗列。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            },
+            {
+              "number": "21",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Discuss the generalisability (external validity) of the study results.",
+              "requirement_zh": "讨论研究结果的推广性（外部真实性）。",
+              "review_focus_en": "Check whether the eligible population and setting support the claimed generalisability.",
+              "review_focus_zh": "核对目标人群与研究场所是否支持所声称的推广性，避免过度外推。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Other information",
+          "name_zh": "其他信息",
+          "item_count": 1,
+          "items": [
+            {
+              "number": "22",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Give the source of funding and the role of the funders for the present study and, if applicable, for the original study on which the present article is based.",
+              "requirement_zh": "说明本研究及（如适用）其原始研究的资助来源与资助者角色。",
+              "review_focus_en": "Check whether the eligible population and setting support the claimed generalisability.",
+              "review_focus_zh": "核对目标人群与研究场所是否支持所声称的推广性，避免过度外推。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/strobe/",
+                "en": "https://global.jikeyan.cn/en/checklists/strobe/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PRISMA",
+      "slug": "prisma",
+      "name": "PRISMA 2020 (Preferred Reporting Items for Systematic Reviews and Meta-Analyses)",
+      "version": "2020",
+      "scope": "Systematic reviews and meta-analyses",
+      "official_url": "https://www.equator-network.org/reporting-guidelines/prisma/",
+      "item_count": 39,
+      "links": {
+        "zh": "https://jikeyan.cn/checklists/prisma/",
+        "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+      },
+      "sections": [
+        {
+          "name": "Title",
+          "name_zh": "标题",
+          "item_count": 1,
+          "items": [
+            {
+              "number": "1",
+              "section": "Title",
+              "section_zh": "标题",
+              "requirement_en": "Identify the report as a systematic review.",
+              "requirement_zh": "标题中标识为系统综述。",
+              "review_focus_en": "Check that the title identifies the design with a recognised term.",
+              "review_focus_zh": "核对标题是否用公认术语标明研究设计。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Abstract",
+          "name_zh": "摘要",
+          "item_count": 1,
+          "items": [
+            {
+              "number": "2",
+              "section": "Abstract",
+              "section_zh": "摘要",
+              "requirement_en": "See the PRISMA 2020 for Abstracts checklist.",
+              "requirement_zh": "参见 PRISMA 2020 摘要清单。",
+              "review_focus_en": "Check that the abstract is structured and numerically consistent with the main text.",
+              "review_focus_zh": "核对摘要是否结构完整，数字与正文一致。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Introduction",
+          "name_zh": "引言",
+          "item_count": 2,
+          "items": [
+            {
+              "number": "3",
+              "section": "Introduction",
+              "section_zh": "引言",
+              "requirement_en": "Describe the rationale for the review in the context of existing knowledge.",
+              "requirement_zh": "结合现有知识说明开展本综述的理由。",
+              "review_focus_en": "Check that the introduction ends with an explicit, testable objective.",
+              "review_focus_zh": "核对引言是否以明确、可检验的研究目的收尾。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "4",
+              "section": "Introduction",
+              "section_zh": "引言",
+              "requirement_en": "State an explicit statement of the objective(s) or question(s) the review addresses.",
+              "requirement_zh": "明确陈述综述的目的或所回答的问题。",
+              "review_focus_en": "Check that the introduction ends with an explicit, testable objective.",
+              "review_focus_zh": "核对引言是否以明确、可检验的研究目的收尾。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Methods",
+          "name_zh": "方法",
+          "item_count": 17,
+          "items": [
+            {
+              "number": "5",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Specify the inclusion and exclusion criteria for the review and how studies were grouped for the syntheses.",
+              "requirement_zh": "说明纳入与排除标准，以及研究如何分组进行合成。",
+              "review_focus_en": "Check that eligibility criteria are operational, reproducible and applied before allocation or sampling.",
+              "review_focus_zh": "纳入排除标准应可操作、可复现，并在分配或抽样前应用。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "6",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Specify all databases, registers, websites, organisations, reference lists and other sources searched or consulted; specify the date when each source was last searched or consulted.",
+              "requirement_zh": "说明检索或咨询的所有数据库、注册库、网站、机构、参考文献列表及其他来源；给出每个来源最后检索或咨询的日期。",
+              "review_focus_en": "Check that the full search strategy, host/platform and last-search date are reproducible.",
+              "review_focus_zh": "核对完整检索式、平台与最后检索日期，确保可复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "7",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Present the full search strategies for all databases, registers and websites, including any filters and limits used.",
+              "requirement_zh": "呈现所有数据库、注册库与网站的完整检索策略，包括所用筛选与限制。",
+              "review_focus_en": "Check that the full search strategy, host/platform and last-search date are reproducible.",
+              "review_focus_zh": "核对完整检索式、平台与最后检索日期，确保可复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "8",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Specify the methods used to decide whether a study met the inclusion criteria of the review, including how many reviewers screened each record.",
+              "requirement_zh": "说明判断研究是否符合纳入标准的方法，包括每条记录由几名评价者筛选。",
+              "review_focus_en": "Check that eligibility criteria are operational, reproducible and applied before allocation or sampling.",
+              "review_focus_zh": "纳入排除标准应可操作、可复现，并在分配或抽样前应用。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "9",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Specify the methods used to collect data from reports, including how many reviewers collected data and whether they worked independently.",
+              "requirement_zh": "说明从报告中提取数据的方法，包括几名评价者提取以及是否独立工作。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "10a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "List and define all outcomes for which data were sought; specify whether all results compatible with each outcome domain were sought.",
+              "requirement_zh": "列出并定义所有拟获取数据的结局；说明是否检索了与每个结局域相符的全部结果。",
+              "review_focus_en": "Check that outcomes, assessment timing and adjudication are defined before results are reported.",
+              "review_focus_zh": "核对结局、评估时点与判定方式是否在报告结果前已定义。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "10b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "List and define all other variables for which data were sought (e.g. participant and intervention characteristics, funding sources); describe any assumptions.",
+              "requirement_zh": "列出并定义所有拟获取的其他变量（如受试者与干预特征、资助来源），并描述相关假设。",
+              "review_focus_en": "Verify funding sources, grant identifiers where allowed and the funder's role in design, analysis and reporting.",
+              "review_focus_zh": "核对资助来源、资助者角色及其对设计、分析与报告的影响。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "11",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Specify the methods used to assess risk of bias in the included studies, including the tool, how many reviewers assessed each study and whether they worked independently.",
+              "requirement_zh": "说明评估纳入研究偏倚风险的方法，包括工具、每项研究的评价者人数及是否独立评估。",
+              "review_focus_en": "Verify the risk-of-bias tool, reviewer number, independence and domain-level judgements.",
+              "review_focus_zh": "核对偏倚风险工具、评价者人数与独立性，以及各领域判断依据。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "12",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Specify for each outcome the effect measure(s) (e.g. risk ratio, mean difference) used in the synthesis or presentation of results.",
+              "requirement_zh": "针对每个结局说明合成或呈现结果时使用的效应量（如风险比、均数差）。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "13a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe the processes used to decide which studies were eligible for each synthesis.",
+              "requirement_zh": "描述决定哪些研究可纳入每个合成分析的过程。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "13b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe any methods required to prepare the data for presentation or synthesis, such as handling of missing summary statistics or data conversions.",
+              "requirement_zh": "描述为呈现或合成而准备数据所需的方法，如处理缺失的汇总统计量或进行数据转换。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "13c",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe any methods used to tabulate or visually display results of individual studies and syntheses.",
+              "requirement_zh": "描述用于表格化或可视化呈现单个研究与合成结果的方法。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "13d",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe any methods used to synthesise results and provide a rationale for the choice(s); describe assumptions for the meta-analysis model and, if applicable, heterogeneity (e.g. tau-squared, I-squared).",
+              "requirement_zh": "描述合成结果的方法并说明选择理由；说明 Meta 分析模型的假设及（如适用）异质性指标（如 tau²、I²）。",
+              "review_focus_en": "Check whether the eligible population and setting support the claimed generalisability.",
+              "review_focus_zh": "核对目标人群与研究场所是否支持所声称的推广性，避免过度外推。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "13e",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe any methods used to explore possible causes of heterogeneity among study results (e.g. subgroup analysis, meta-regression).",
+              "requirement_zh": "描述探索研究间异质性可能原因的方法（如亚组分析、Meta 回归）。",
+              "review_focus_en": "Distinguish prespecified from exploratory subgroup analyses and report interaction tests, not within-subgroup P values alone.",
+              "review_focus_zh": "区分预设与探索性亚组，报告交互作用检验，不能只报各组内 P 值。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "13f",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe any sensitivity analyses conducted to assess robustness of the synthesised results.",
+              "requirement_zh": "描述为评估合成结果稳健性而进行的敏感性分析。",
+              "review_focus_en": "Verify that sensitivity analyses are prespecified, justified and reported with the same effect measure.",
+              "review_focus_zh": "确认敏感性分析为预设、有理由，并与主分析使用同一效应量口径。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "14",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe any methods used to assess risk of bias due to missing results in a synthesis (arising from reporting biases).",
+              "requirement_zh": "描述评估因缺失结果（报告偏倚）导致偏倚风险的方法。",
+              "review_focus_en": "Verify the risk-of-bias tool, reviewer number, independence and domain-level judgements.",
+              "review_focus_zh": "核对偏倚风险工具、评价者人数与独立性，以及各领域判断依据。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "15",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe any methods used to assess certainty (or confidence) in the body of evidence for an outcome.",
+              "requirement_zh": "描述评估某结局证据体确定性（或置信度）的方法。",
+              "review_focus_en": "Check the certainty framework, downgrading reasons and consistency across outcomes.",
+              "review_focus_zh": "核对证据确定性框架、降级理由及不同结局间的一致性。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Results",
+          "name_zh": "结果",
+          "item_count": 11,
+          "items": [
+            {
+              "number": "16a",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Describe the results of the search and selection process, from the number of records identified to the number of studies included, ideally using a flow diagram.",
+              "requirement_zh": "描述检索与筛选过程的结果，从识别记录数到纳入研究数，最好使用流程图。",
+              "review_focus_en": "Reconcile every number in the flow diagram with the tables; unexplained attrition is a common revision request.",
+              "review_focus_zh": "流程图各节点人数应与表格完全对账，无法解释的失访常被审稿人要求补充。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "16b",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Cite studies that might appear to meet the inclusion criteria but which were excluded, and explain why they were excluded.",
+              "requirement_zh": "引用看似符合纳入标准但被排除的研究，并解释排除原因。",
+              "review_focus_en": "Check that eligibility criteria are operational, reproducible and applied before allocation or sampling.",
+              "review_focus_zh": "纳入排除标准应可操作、可复现，并在分配或抽样前应用。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "17",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Cite each included study and present its characteristics.",
+              "requirement_zh": "引用每项纳入研究并呈现其特征。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "18",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Present assessments of risk of bias for each included study.",
+              "requirement_zh": "呈现每项纳入研究的偏倚风险评估。",
+              "review_focus_en": "Verify the risk-of-bias tool, reviewer number, independence and domain-level judgements.",
+              "review_focus_zh": "核对偏倚风险工具、评价者人数与独立性，以及各领域判断依据。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "19",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "For all outcomes, present for each study (a) summary statistics for each group where appropriate and (b) an effect estimate and its precision; ideally use structured tables or plots.",
+              "requirement_zh": "对所有结局，呈现每项研究的（a）各组汇总统计量（如适用）与（b）效应估计及精确度；最好使用结构化表格或图。",
+              "review_focus_en": "Require an effect estimate with a 95% CI and a stated denominator, not only a P value.",
+              "review_focus_zh": "要求给出效应估计与 95% CI 及明确分母，不能只报 P 值。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "20a",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "For each synthesis, briefly summarise the characteristics and risk of bias among contributing studies.",
+              "requirement_zh": "对每个合成分析，简要总结纳入研究的特征与偏倚风险。",
+              "review_focus_en": "Verify the risk-of-bias tool, reviewer number, independence and domain-level judgements.",
+              "review_focus_zh": "核对偏倚风险工具、评价者人数与独立性，以及各领域判断依据。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "20b",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Present results of all statistical syntheses conducted, with summary estimate and precision and measures of heterogeneity.",
+              "requirement_zh": "呈现所有统计合成结果，包括汇总估计、精确度与异质性指标。",
+              "review_focus_en": "Require an effect estimate with a 95% CI and a stated denominator, not only a P value.",
+              "review_focus_zh": "要求给出效应估计与 95% CI 及明确分母，不能只报 P 值。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "20c",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Present results of all investigations of possible causes of heterogeneity among study results.",
+              "requirement_zh": "呈现对研究间异质性可能原因的所有探索结果。",
+              "review_focus_en": "Check that heterogeneity is quantified and interpreted, not merely reported as a P value.",
+              "review_focus_zh": "异质性应量化并解读，不能只给一个 P 值。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "20d",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Present results of all sensitivity analyses conducted.",
+              "requirement_zh": "呈现所有敏感性分析的结果。",
+              "review_focus_en": "Verify that sensitivity analyses are prespecified, justified and reported with the same effect measure.",
+              "review_focus_zh": "确认敏感性分析为预设、有理由，并与主分析使用同一效应量口径。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "21",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Present assessments of risk of bias due to missing results (arising from reporting biases) for each synthesis assessed.",
+              "requirement_zh": "对每个评估的合成分析，呈现因缺失结果（报告偏倚）导致的偏倚风险评估。",
+              "review_focus_en": "Verify the risk-of-bias tool, reviewer number, independence and domain-level judgements.",
+              "review_focus_zh": "核对偏倚风险工具、评价者人数与独立性，以及各领域判断依据。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "22",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Present assessments of certainty (or confidence) in the body of evidence for each outcome assessed.",
+              "requirement_zh": "对每个评估的结局，呈现证据体确定性（或置信度）评估。",
+              "review_focus_en": "Check the certainty framework, downgrading reasons and consistency across outcomes.",
+              "review_focus_zh": "核对证据确定性框架、降级理由及不同结局间的一致性。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Discussion",
+          "name_zh": "讨论",
+          "item_count": 3,
+          "items": [
+            {
+              "number": "23a",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Provide a general interpretation of the results in the context of other evidence.",
+              "requirement_zh": "结合其他证据对结果作总体解读。",
+              "review_focus_en": "Check that interpretation stays within the limits of the design and the data.",
+              "review_focus_zh": "核对解读是否限于设计与数据所能支持的范围。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "23b",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Discuss any limitations of the processes used and of the evidence included in the review.",
+              "requirement_zh": "讨论所用流程与纳入证据的局限性。",
+              "review_focus_en": "Require limitations to address direction and magnitude of bias, not a generic list.",
+              "review_focus_zh": "局限性应说明偏倚的方向与大小，避免套话式罗列。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "23c",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Discuss implications of the results for practice, policy and future research.",
+              "requirement_zh": "讨论结果对实践、政策与未来研究的意义。",
+              "review_focus_en": "Check that interpretation stays within the limits of the design and the data.",
+              "review_focus_zh": "核对解读是否限于设计与数据所能支持的范围。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Other information",
+          "name_zh": "其他信息",
+          "item_count": 4,
+          "items": [
+            {
+              "number": "24",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Provide registration information for the review, including register name and registration number, or state that the review was not registered.",
+              "requirement_zh": "提供综述注册信息，包括注册库名称与注册号，或说明未注册。",
+              "review_focus_en": "Confirm the registration number, registry name and whether the registry entry matches the reported methods.",
+              "review_focus_zh": "确认注册号、注册机构，并核对注册记录与论文方法是否一致。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "25",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Declare sources of financial or non-financial support and the role of the funders or sponsors.",
+              "requirement_zh": "声明财务或非财务支持来源及资助者或申办者的角色。",
+              "review_focus_en": "Verify funding sources, grant identifiers where allowed and the funder's role in design, analysis and reporting.",
+              "review_focus_zh": "核对资助来源、资助者角色及其对设计、分析与报告的影响。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "26",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Declare any competing interests of review authors.",
+              "requirement_zh": "声明综述作者的任何利益冲突。",
+              "review_focus_en": "Check that administrative statements are complete and verifiable.",
+              "review_focus_zh": "核对行政性声明是否完整、可核验。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            },
+            {
+              "number": "27",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Indicate where the data, analytic code, search strategies and other materials used in the review are available.",
+              "requirement_zh": "指出综述所用数据、分析代码、检索策略及其他材料的获取位置。",
+              "review_focus_en": "Check that the full search strategy, host/platform and last-search date are reproducible.",
+              "review_focus_zh": "核对完整检索式、平台与最后检索日期，确保可复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/prisma/",
+                "en": "https://global.jikeyan.cn/en/checklists/prisma/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TRIPOD",
+      "slug": "tripod",
+      "name": "TRIPOD (Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis)",
+      "version": "2015 (TRIPOD+AI statement issued 2024)",
+      "scope": "Development and/or validation of prediction models",
+      "official_url": "https://www.equator-network.org/reporting-guidelines/tripod-statement/",
+      "item_count": 35,
+      "links": {
+        "zh": "https://jikeyan.cn/checklists/tripod/",
+        "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+      },
+      "sections": [
+        {
+          "name": "Title and abstract",
+          "name_zh": "标题与摘要",
+          "item_count": 2,
+          "items": [
+            {
+              "number": "1",
+              "section": "Title and abstract",
+              "section_zh": "标题与摘要",
+              "requirement_en": "Identify the study as developing and/or validating a multivariable prediction model, the target population and the outcome to be predicted.",
+              "requirement_zh": "标题或摘要中标识研究为开发或验证多变量预测模型，并说明目标人群与待预测结局。",
+              "review_focus_en": "Check that the title identifies the design with a recognised term, not a vague label.",
+              "review_focus_zh": "标题应使用公认术语标明研究设计，避免模糊表述。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "2",
+              "section": "Title and abstract",
+              "section_zh": "标题与摘要",
+              "requirement_en": "Provide a structured summary of objectives, study design, setting, participants, sample size, predictors, outcome, statistical methods, results and conclusions.",
+              "requirement_zh": "提供结构式摘要，涵盖目的、研究设计、场所、受试者、样本量、预测因子、结局、统计方法、结果与结论。",
+              "review_focus_en": "Verify the abstract reports design, methods, results and conclusions with the same numbers as the main text.",
+              "review_focus_zh": "核对摘要是否覆盖设计、方法、结果与结论，且数字与正文一致。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Introduction",
+          "name_zh": "引言",
+          "item_count": 2,
+          "items": [
+            {
+              "number": "3a",
+              "section": "Introduction",
+              "section_zh": "引言",
+              "requirement_en": "Explain the medical context (including whether diagnostic or prognostic) and rationale for developing or validating the model, including references to existing models.",
+              "requirement_zh": "解释医学背景（包括诊断性或预后性）及开发或验证模型的理由，并引用现有模型。",
+              "review_focus_en": "Check that the rationale names a specific evidence gap rather than a generic burden statement.",
+              "review_focus_zh": "核对研究理由是否指向具体证据缺口，避免泛泛陈述疾病负担。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "3b",
+              "section": "Introduction",
+              "section_zh": "引言",
+              "requirement_en": "Specify the objectives, including whether the study describes development, validation, or both.",
+              "requirement_zh": "明确研究目的，包括是描述开发、验证还是两者兼有。",
+              "review_focus_en": "Check that the objective is specific, testable and matched to the primary analysis.",
+              "review_focus_zh": "核对研究目的是否具体、可检验，并与主要分析一一对应。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Methods",
+          "name_zh": "方法",
+          "item_count": 17,
+          "items": [
+            {
+              "number": "4a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe the study design or source of data (e.g. randomised trial, cohort, registry data), separately for development and validation data sets.",
+              "requirement_zh": "描述研究设计或数据来源（如随机试验、队列、注册数据），并分别说明开发与验证数据集。",
+              "review_focus_en": "Confirm the design is named, justified and consistent with the stated objective.",
+              "review_focus_zh": "核对设计是否明确命名、有理由，并与研究目的匹配。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "4b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Specify the key study dates, including start of accrual, end of accrual and end of follow-up.",
+              "requirement_zh": "说明关键研究日期，包括开始招募、结束招募与结束随访。",
+              "review_focus_en": "Verify setting, recruitment window and follow-up dates are explicit enough to judge transportability.",
+              "review_focus_zh": "核对场所、招募窗口与随访日期，确保读者可判断结果的可迁移性。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "5a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Specify key elements of the study setting (e.g. primary care, secondary care, general population), including number and location of centres.",
+              "requirement_zh": "说明研究场所的关键要素（如基层、二级医疗、普通人群），包括中心数量与地点。",
+              "review_focus_en": "Verify setting, recruitment window and follow-up dates are explicit enough to judge transportability.",
+              "review_focus_zh": "核对场所、招募窗口与随访日期，确保读者可判断结果的可迁移性。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "5b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe eligibility criteria for participants.",
+              "requirement_zh": "描述受试者的纳入排除标准。",
+              "review_focus_en": "Check that eligibility criteria are operational, reproducible and applied before allocation or sampling.",
+              "review_focus_zh": "纳入排除标准应可操作、可复现，并在分配或抽样前应用。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "5c",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Give details of treatments received, if relevant.",
+              "requirement_zh": "如相关，给出所接受治疗的细节。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "6a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Clearly define the outcome that is predicted by the model, including how and when assessed.",
+              "requirement_zh": "清晰定义模型所预测的结局，包括评估方式与时间。",
+              "review_focus_en": "Check that outcomes, assessment timing and adjudication are defined before results are reported.",
+              "review_focus_zh": "核对结局、评估时点与判定方式是否在报告结果前已定义。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "6b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Report any actions to blind assessment of the outcome to be predicted.",
+              "requirement_zh": "报告对结局评估实施盲法的任何措施。",
+              "review_focus_en": "Check who was blinded after assignment, how blinding was maintained and whether blinding was broken.",
+              "review_focus_zh": "核对分配后对谁设盲、如何维持盲法以及是否破盲，避免笼统写“双盲”。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "7a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Clearly define all predictors used, including how and when they were measured.",
+              "requirement_zh": "清晰定义所有使用的预测因子，包括测量方式与时间。",
+              "review_focus_en": "Verify predictor definitions, measurement timing and handling of categorical or continuous terms.",
+              "review_focus_zh": "核对预测因子定义、测量时点及分类或连续变量的处理方式。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "7b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Report any actions to blind assessment of predictors for the outcome and other predictors.",
+              "requirement_zh": "报告对预测因子及结局评估实施盲法的任何措施。",
+              "review_focus_en": "Check who was blinded after assignment, how blinding was maintained and whether blinding was broken.",
+              "review_focus_zh": "核对分配后对谁设盲、如何维持盲法以及是否破盲，避免笼统写“双盲”。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "8",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Explain how the study size was arrived at, ideally with a sample size calculation accounting for events per variable and expected model performance.",
+              "requirement_zh": "解释样本量的确定过程，最好给出考虑每变量事件数与预期模型性能的样本量计算。",
+              "review_focus_en": "Confirm the sample-size inputs (effect, alpha, power, variability, dropout) are all reported and reproducible.",
+              "review_focus_zh": "确认样本量参数（效应、α、把握度、变异、脱落）齐全且可复算，不能只给最终例数。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "9",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe how predictors were handled in the analyses, including any categorisation or transformation.",
+              "requirement_zh": "描述分析中如何处理预测因子，包括任何分类或变换。",
+              "review_focus_en": "Verify predictor definitions, measurement timing and handling of categorical or continuous terms.",
+              "review_focus_zh": "核对预测因子定义、测量时点及分类或连续变量的处理方式。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "10a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Specify type of model, all model-building procedures (including any predictor selection) and method for internal validation.",
+              "requirement_zh": "说明模型类型、所有建模步骤（包括预测因子筛选）及内部验证方法。",
+              "review_focus_en": "Verify predictor definitions, measurement timing and handling of categorical or continuous terms.",
+              "review_focus_zh": "核对预测因子定义、测量时点及分类或连续变量的处理方式。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "10b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "If validation is reported, describe how the predictions were calculated.",
+              "requirement_zh": "如报告验证，描述预测值的计算方式。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "10c",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Specify all measures used to assess model performance and, if relevant, to compare multiple models.",
+              "requirement_zh": "说明用于评估模型性能及（如相关）比较多个模型的所有指标。",
+              "review_focus_en": "Check that the method description is reproducible from the text alone.",
+              "review_focus_zh": "核对方法描述能否仅凭正文复现。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "10d",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe any model updating (e.g. recalibration) arising from the validation, if done.",
+              "requirement_zh": "描述因验证而进行的任何模型更新（如重新校准）。",
+              "review_focus_en": "Require discrimination and calibration with CIs, ideally with optimism correction and a calibration plot.",
+              "review_focus_zh": "要求报告区分度与校准及 CI，最好给出乐观度校正与校准图。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "11",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe how missing data were handled and any imputation method used.",
+              "requirement_zh": "描述缺失数据的处理方式及所用插补方法。",
+              "review_focus_en": "Check the amount of missing data, the assumed mechanism and the handling method (complete case, MI, weighting).",
+              "review_focus_zh": "核对缺失比例、假设机制与处理方法（完整病例、多重插补、加权），并做敏感性分析。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "12",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Describe any statistical methods used to account for complexity in the data structure (e.g. clustering).",
+              "requirement_zh": "描述处理数据结构复杂性（如聚类）的任何统计方法。",
+              "review_focus_en": "Verify that every reported estimate can be traced to a named statistical method and model.",
+              "review_focus_zh": "核对每个报告估计是否都能对应到明确的统计方法与模型。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Results",
+          "name_zh": "结果",
+          "item_count": 8,
+          "items": [
+            {
+              "number": "13a",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Describe the flow of participants through the study, including the number with and without the outcome and, if applicable, a summary of follow-up time; a flow diagram is recommended.",
+              "requirement_zh": "描述受试者在研究中的流程，包括有结局与无结局的人数及（如适用）随访时间摘要；推荐使用流程图。",
+              "review_focus_en": "Reconcile every number in the flow diagram with the tables; unexplained attrition is a common revision request.",
+              "review_focus_zh": "流程图各节点人数应与表格完全对账，无法解释的失访常被审稿人要求补充。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "13b",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Describe the characteristics of the participants (basic demographics, clinical features, available predictors), including the number with missing data.",
+              "requirement_zh": "描述受试者特征（基本人口学、临床特征、可用预测因子），包括缺失数据人数。",
+              "review_focus_en": "Check the amount of missing data, the assumed mechanism and the handling method (complete case, MI, weighting).",
+              "review_focus_zh": "核对缺失比例、假设机制与处理方法（完整病例、多重插补、加权），并做敏感性分析。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "14a",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Show the distribution of important variables (including number and proportion with missing values); specify the number of participants and outcome events in development and validation sets.",
+              "requirement_zh": "展示重要变量的分布（包括缺失值的数量与比例）；说明开发集与验证集中的受试者人数与结局事件数。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "14b",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Report unadjusted association between each candidate predictor and outcome.",
+              "requirement_zh": "报告每个候选预测因子与结局的未校正关联。",
+              "review_focus_en": "Verify predictor definitions, measurement timing and handling of categorical or continuous terms.",
+              "review_focus_zh": "核对预测因子定义、测量时点及分类或连续变量的处理方式。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "15a",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Present the full prediction model to allow predictions for individuals (i.e. all regression coefficients, and model intercept or baseline survival at a given time point).",
+              "requirement_zh": "呈现完整预测模型以便对个体进行预测（即所有回归系数，以及模型截距或特定时间点的基线生存）。",
+              "review_focus_en": "Check baseline balance, denominators and whether standardised differences are reported for key confounders.",
+              "review_focus_zh": "核对基线均衡性、分母，以及关键混杂因素是否报告标准化差异。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "15b",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Explain how to use the prediction model.",
+              "requirement_zh": "说明如何使用该预测模型。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "16",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Report performance measures (with CIs) for the prediction model, including discrimination and calibration; specify whether they refer to development, validation or both.",
+              "requirement_zh": "报告预测模型的性能指标（含 CI），包括区分度与校准；说明其对应开发、验证还是两者。",
+              "review_focus_en": "Require discrimination and calibration with CIs, ideally with optimism correction and a calibration plot.",
+              "review_focus_zh": "要求报告区分度与校准及 CI，最好给出乐观度校正与校准图。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "17",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "If done, report results of any model updating and performance after updating.",
+              "requirement_zh": "如实施，报告模型更新的结果及更新后的性能。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Discussion",
+          "name_zh": "讨论",
+          "item_count": 4,
+          "items": [
+            {
+              "number": "18",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Discuss limitations and interpret the results in the context of the objectives and any comparison with prior models.",
+              "requirement_zh": "结合研究目的及与既往模型的比较，讨论局限性并解读结果。",
+              "review_focus_en": "Require limitations to address direction and magnitude of bias, not a generic list.",
+              "review_focus_zh": "局限性应说明偏倚的方向与大小，避免套话式罗列。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "19a",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Discuss any limitations of the study (such as nonrepresentative sample, few events per predictor, missing data).",
+              "requirement_zh": "讨论研究的任何局限性（如样本不具代表性、每预测因子事件数过少、缺失数据）。",
+              "review_focus_en": "Check the amount of missing data, the assumed mechanism and the handling method (complete case, MI, weighting).",
+              "review_focus_zh": "核对缺失比例、假设机制与处理方法（完整病例、多重插补、加权），并做敏感性分析。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "19b",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Give an overall interpretation of the results, considering objectives, limitations, results from similar studies and other relevant evidence.",
+              "requirement_zh": "结合目的、局限性、同类研究结果与其他相关证据，对结果作总体解读。",
+              "review_focus_en": "Require limitations to address direction and magnitude of bias, not a generic list.",
+              "review_focus_zh": "局限性应说明偏倚的方向与大小，避免套话式罗列。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "20",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Discuss the potential clinical use of the model and implications for future research, including need for external validation or impact studies.",
+              "requirement_zh": "讨论模型的潜在临床用途及对未来研究的意义，包括外部验证或影响研究的必要性。",
+              "review_focus_en": "Check that interpretation stays within the limits of the design and the data.",
+              "review_focus_zh": "核对解读是否限于设计与数据所能支持的范围。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Other information",
+          "name_zh": "其他信息",
+          "item_count": 2,
+          "items": [
+            {
+              "number": "21",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Provide information about the availability of supplementary resources, such as study protocol, web calculator and model code.",
+              "requirement_zh": "提供补充资源（如研究方案、网页计算器与模型代码）的获取信息。",
+              "review_focus_en": "State where the full protocol (and statistical analysis plan) can be accessed and note any deviations.",
+              "review_focus_zh": "说明完整方案与统计分析计划的获取途径，并交代与方案的偏离。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            },
+            {
+              "number": "22",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Give the source of funding and the role of funders for the present study.",
+              "requirement_zh": "给出本研究资助来源与资助者角色。",
+              "review_focus_en": "Verify funding sources, grant identifiers where allowed and the funder's role in design, analysis and reporting.",
+              "review_focus_zh": "核对资助来源、资助者角色及其对设计、分析与报告的影响。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/tripod/",
+                "en": "https://global.jikeyan.cn/en/checklists/tripod/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CARE",
+      "slug": "care",
+      "name": "CARE (CAse REport) guidelines",
+      "version": "2013",
+      "scope": "Clinical case reports",
+      "official_url": "https://www.equator-network.org/reporting-guidelines/care/",
+      "item_count": 27,
+      "links": {
+        "zh": "https://jikeyan.cn/checklists/care/",
+        "en": "https://global.jikeyan.cn/en/checklists/care/"
+      },
+      "sections": [
+        {
+          "name": "Title",
+          "name_zh": "标题",
+          "item_count": 1,
+          "items": [
+            {
+              "number": "1",
+              "section": "Title",
+              "section_zh": "标题",
+              "requirement_en": "The words \"case report\" (or \"case study\") should appear in the title along with the phenomenon of greatest interest.",
+              "requirement_zh": "标题中应出现“病例报告”（或“病例研究”）一词，并包含最受关注的临床现象。",
+              "review_focus_en": "Check that the title identifies the design with a recognised term, not a vague label.",
+              "review_focus_zh": "标题应使用公认术语标明研究设计，避免模糊表述。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Key words",
+          "name_zh": "关键词",
+          "item_count": 1,
+          "items": [
+            {
+              "number": "2",
+              "section": "Key words",
+              "section_zh": "关键词",
+              "requirement_en": "Two to five key words that identify diagnoses or interventions in this case report, including \"case report\".",
+              "requirement_zh": "提供 2–5 个标识本病例诊断或干预的关键词，并包含“病例报告”。",
+              "review_focus_en": "Check that key words are specific, indexable and include the study type.",
+              "review_focus_zh": "核对关键词是否具体、可检索，并包含研究类型。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Abstract",
+          "name_zh": "摘要",
+          "item_count": 3,
+          "items": [
+            {
+              "number": "3a",
+              "section": "Abstract",
+              "section_zh": "摘要",
+              "requirement_en": "Introduction: what is unique about this case and what does it add to the scientific literature?",
+              "requirement_zh": "引言：本病例的独特之处及其对科学文献的贡献。",
+              "review_focus_en": "Check that the abstract is structured and numerically consistent with the main text.",
+              "review_focus_zh": "核对摘要是否结构完整，数字与正文一致。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "3b",
+              "section": "Abstract",
+              "section_zh": "摘要",
+              "requirement_en": "Main symptoms and/or important clinical findings; the main diagnoses, therapeutic interventions and outcomes.",
+              "requirement_zh": "主要症状和/或重要临床发现；主要诊断、治疗干预与结局。",
+              "review_focus_en": "Check that the abstract is structured and numerically consistent with the main text.",
+              "review_focus_zh": "核对摘要是否结构完整，数字与正文一致。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "3c",
+              "section": "Abstract",
+              "section_zh": "摘要",
+              "requirement_en": "Conclusion: the main \"take-away\" lesson(s) from this case report without over-generalising.",
+              "requirement_zh": "结论：本病例报告的主要可借鉴要点，避免过度外推。",
+              "review_focus_en": "Check that the abstract is structured and numerically consistent with the main text.",
+              "review_focus_zh": "核对摘要是否结构完整，数字与正文一致。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Introduction",
+          "name_zh": "引言",
+          "item_count": 1,
+          "items": [
+            {
+              "number": "4",
+              "section": "Introduction",
+              "section_zh": "引言",
+              "requirement_en": "Briefly summarise why this case is unique with medical literature references.",
+              "requirement_zh": "简要总结本病例的独特之处，并引用医学文献。",
+              "review_focus_en": "Check that the introduction ends with an explicit, testable objective.",
+              "review_focus_zh": "核对引言是否以明确、可检验的研究目的收尾。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Patient information",
+          "name_zh": "患者信息",
+          "item_count": 4,
+          "items": [
+            {
+              "number": "5a",
+              "section": "Patient information",
+              "section_zh": "患者信息",
+              "requirement_en": "De-identified patient-specific information: age, sex, race/ethnicity and other relevant demographics; avoid identifying details.",
+              "requirement_zh": "去标识化的患者信息：年龄、性别、种族/民族及其他相关人口学资料；避免可识别细节。",
+              "review_focus_en": "Check baseline balance, denominators and whether standardised differences are reported for key confounders.",
+              "review_focus_zh": "核对基线均衡性、分母，以及关键混杂因素是否报告标准化差异。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "5b",
+              "section": "Patient information",
+              "section_zh": "患者信息",
+              "requirement_en": "Primary concerns and symptoms of the patient.",
+              "requirement_zh": "患者的主要诉求与症状。",
+              "review_focus_en": "Check that patient information is de-identified and clinically sufficient.",
+              "review_focus_zh": "核对患者信息是否去标识且临床信息充分。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "5c",
+              "section": "Patient information",
+              "section_zh": "患者信息",
+              "requirement_en": "Medical, family and psycho-social history including relevant genetic information and relevant comorbidities.",
+              "requirement_zh": "病史、家族史与社会心理史，包括相关遗传信息与合并症。",
+              "review_focus_en": "Check that patient information is de-identified and clinically sufficient.",
+              "review_focus_zh": "核对患者信息是否去标识且临床信息充分。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "5d",
+              "section": "Patient information",
+              "section_zh": "患者信息",
+              "requirement_en": "Relevant past interventions and their outcomes.",
+              "requirement_zh": "相关既往干预及其结局。",
+              "review_focus_en": "Check that patient information is de-identified and clinically sufficient.",
+              "review_focus_zh": "核对患者信息是否去标识且临床信息充分。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Clinical findings",
+          "name_zh": "临床发现",
+          "item_count": 1,
+          "items": [
+            {
+              "number": "6",
+              "section": "Clinical findings",
+              "section_zh": "临床发现",
+              "requirement_en": "Describe significant physical examination (PE) and important clinical findings.",
+              "requirement_zh": "描述有意义的体格检查与重要临床发现。",
+              "review_focus_en": "Check that clinical findings are described with enough detail to support the diagnosis.",
+              "review_focus_zh": "核对临床发现是否足以支持诊断。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Timeline",
+          "name_zh": "时间线",
+          "item_count": 1,
+          "items": [
+            {
+              "number": "7",
+              "section": "Timeline",
+              "section_zh": "时间线",
+              "requirement_en": "Important dates and times in this case (table or figure recommended).",
+              "requirement_zh": "本病例的重要日期与时间（推荐使用表格或图）。",
+              "review_focus_en": "Verify setting, recruitment window and follow-up dates are explicit enough to judge transportability.",
+              "review_focus_zh": "核对场所、招募窗口与随访日期，确保读者可判断结果的可迁移性。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Diagnostic assessment",
+          "name_zh": "诊断评估",
+          "item_count": 4,
+          "items": [
+            {
+              "number": "8a",
+              "section": "Diagnostic assessment",
+              "section_zh": "诊断评估",
+              "requirement_en": "Diagnostic methods (e.g. PE, laboratory testing, imaging, questionnaires).",
+              "requirement_zh": "诊断方法（如体格检查、实验室检查、影像学、问卷）。",
+              "review_focus_en": "Check that the diagnostic pathway and its uncertainties are transparent.",
+              "review_focus_zh": "核对诊断路径及其不确定性是否透明。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "8b",
+              "section": "Diagnostic assessment",
+              "section_zh": "诊断评估",
+              "requirement_en": "Diagnostic challenges (e.g. access, financial, language/cultural).",
+              "requirement_zh": "诊断挑战（如可及性、经济、语言/文化）。",
+              "review_focus_en": "Check that the diagnostic pathway and its uncertainties are transparent.",
+              "review_focus_zh": "核对诊断路径及其不确定性是否透明。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "8c",
+              "section": "Diagnostic assessment",
+              "section_zh": "诊断评估",
+              "requirement_en": "Diagnosis (including other diagnoses considered).",
+              "requirement_zh": "诊断（包括考虑过的其他诊断）。",
+              "review_focus_en": "Check that the diagnostic pathway and its uncertainties are transparent.",
+              "review_focus_zh": "核对诊断路径及其不确定性是否透明。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "8d",
+              "section": "Diagnostic assessment",
+              "section_zh": "诊断评估",
+              "requirement_en": "Prognosis (such as staging in oncology) as applicable, including the reasoning behind it.",
+              "requirement_zh": "如适用，说明预后（如肿瘤分期）及其推理依据。",
+              "review_focus_en": "Check whether the eligible population and setting support the claimed generalisability.",
+              "review_focus_zh": "核对目标人群与研究场所是否支持所声称的推广性，避免过度外推。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Therapeutic intervention",
+          "name_zh": "治疗干预",
+          "item_count": 1,
+          "items": [
+            {
+              "number": "9",
+              "section": "Therapeutic intervention",
+              "section_zh": "治疗干预",
+              "requirement_en": "Types of intervention (pharmacologic, surgical, preventive, etc.), administration details (dosage, strength, duration), and changes to intervention with rationale.",
+              "requirement_zh": "干预类型（药物、手术、预防等）、实施细节（剂量、强度、疗程）及干预变更与理由。",
+              "review_focus_en": "Check that the intervention and its changes are reported precisely.",
+              "review_focus_zh": "核对干预及变更是否精确报告。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Follow-up and outcomes",
+          "name_zh": "随访与结局",
+          "item_count": 4,
+          "items": [
+            {
+              "number": "10a",
+              "section": "Follow-up and outcomes",
+              "section_zh": "随访与结局",
+              "requirement_en": "Clinician-assessed outcomes and patient-assessed outcomes, if available.",
+              "requirement_zh": "临床医生评估的结局与患者自评结局（如可获得）。",
+              "review_focus_en": "Check that follow-up duration, adherence and outcomes are complete.",
+              "review_focus_zh": "核对随访时长、依从性与结局是否完整。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "10b",
+              "section": "Follow-up and outcomes",
+              "section_zh": "随访与结局",
+              "requirement_en": "Important follow-up diagnostic and other test results.",
+              "requirement_zh": "重要的随访诊断及其他检查结果。",
+              "review_focus_en": "Check that follow-up duration, adherence and outcomes are complete.",
+              "review_focus_zh": "核对随访时长、依从性与结局是否完整。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "10c",
+              "section": "Follow-up and outcomes",
+              "section_zh": "随访与结局",
+              "requirement_en": "Intervention adherence and tolerability (how was this assessed?).",
+              "requirement_zh": "干预依从性与耐受性（如何评估？）。",
+              "review_focus_en": "Check that follow-up duration, adherence and outcomes are complete.",
+              "review_focus_zh": "核对随访时长、依从性与结局是否完整。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "10d",
+              "section": "Follow-up and outcomes",
+              "section_zh": "随访与结局",
+              "requirement_en": "Adverse and unanticipated events.",
+              "requirement_zh": "不良事件与非预期事件。",
+              "review_focus_en": "Check that harms are reported per group with denominators, severity and relation to the intervention.",
+              "review_focus_zh": "核对不良事件是否按组、按分母、按严重程度及与干预的关系完整报告。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Discussion",
+          "name_zh": "讨论",
+          "item_count": 4,
+          "items": [
+            {
+              "number": "11a",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Strengths and limitations in your approach to this case.",
+              "requirement_zh": "本病例处理方法的优势与局限。",
+              "review_focus_en": "Require limitations to address direction and magnitude of bias, not a generic list.",
+              "review_focus_zh": "局限性应说明偏倚的方向与大小，避免套话式罗列。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "11b",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Discussion of the relevant medical literature.",
+              "requirement_zh": "讨论相关医学文献。",
+              "review_focus_en": "Check that interpretation stays within the limits of the design and the data.",
+              "review_focus_zh": "核对解读是否限于设计与数据所能支持的范围。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "11c",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "The rationale for conclusions (including assessment of possible causes).",
+              "requirement_zh": "结论的依据（包括对可能原因的评估）。",
+              "review_focus_en": "Check that interpretation stays within the limits of the design and the data.",
+              "review_focus_zh": "核对解读是否限于设计与数据所能支持的范围。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            },
+            {
+              "number": "11d",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "The primary \"take-away\" lessons of this case report (without speculation) within a global context.",
+              "requirement_zh": "在全局背景下总结本病例报告的主要可借鉴要点（避免推测）。",
+              "review_focus_en": "Check that interpretation stays within the limits of the design and the data.",
+              "review_focus_zh": "核对解读是否限于设计与数据所能支持的范围。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Patient perspective",
+          "name_zh": "患者视角",
+          "item_count": 1,
+          "items": [
+            {
+              "number": "12",
+              "section": "Patient perspective",
+              "section_zh": "患者视角",
+              "requirement_en": "The patient should share their perspective on the treatment(s) they received, when possible.",
+              "requirement_zh": "如可能，患者应分享其对所接受治疗的看法。",
+              "review_focus_en": "Check that the patient perspective is reported without identifiers.",
+              "review_focus_zh": "核对患者视角是否在不泄露身份的前提下报告。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Informed consent",
+          "name_zh": "知情同意",
+          "item_count": 1,
+          "items": [
+            {
+              "number": "13",
+              "section": "Informed consent",
+              "section_zh": "知情同意",
+              "requirement_en": "Did the patient give informed consent? Please provide if requested.",
+              "requirement_zh": "患者是否给予知情同意？如被要求请提供。",
+              "review_focus_en": "Confirm consent was obtained and that the consent statement contains no identifying information.",
+              "review_focus_zh": "确认已取得知情同意，且同意声明中不含任何可识别信息。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/care/",
+                "en": "https://global.jikeyan.cn/en/checklists/care/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "STARD",
+      "slug": "stard",
+      "name": "STARD 2015 (Standards for Reporting Diagnostic Accuracy Studies)",
+      "version": "2015",
+      "scope": "Diagnostic accuracy studies",
+      "official_url": "https://www.equator-network.org/reporting-guidelines/stard/",
+      "item_count": 33,
+      "links": {
+        "zh": "https://jikeyan.cn/checklists/stard/",
+        "en": "https://global.jikeyan.cn/en/checklists/stard/"
+      },
+      "sections": [
+        {
+          "name": "Title/Abstract",
+          "name_zh": "标题/摘要",
+          "item_count": 2,
+          "items": [
+            {
+              "number": "1",
+              "section": "Title/Abstract",
+              "section_zh": "标题/摘要",
+              "requirement_en": "Identification as a study of diagnostic accuracy using at least one measure of accuracy (such as sensitivity, specificity, predictive values or AUC).",
+              "requirement_zh": "标题/摘要中标识为诊断准确性研究，并至少使用一种准确性指标（如灵敏度、特异度、预测值或 AUC）。",
+              "review_focus_en": "Require discrimination and calibration with CIs, ideally with optimism correction and a calibration plot.",
+              "review_focus_zh": "要求报告区分度与校准及 CI，最好给出乐观度校正与校准图。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "2",
+              "section": "Title/Abstract",
+              "section_zh": "标题/摘要",
+              "requirement_en": "Structured summary of study design, methods, results and conclusions (see STARD for Abstracts).",
+              "requirement_zh": "提供结构式摘要，概述研究设计、方法、结果与结论（参见 STARD 摘要规范）。",
+              "review_focus_en": "Verify the abstract reports design, methods, results and conclusions with the same numbers as the main text.",
+              "review_focus_zh": "核对摘要是否覆盖设计、方法、结果与结论，且数字与正文一致。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Introduction",
+          "name_zh": "引言",
+          "item_count": 2,
+          "items": [
+            {
+              "number": "3",
+              "section": "Introduction",
+              "section_zh": "引言",
+              "requirement_en": "Scientific and clinical background, including the intended use and clinical role of the index test.",
+              "requirement_zh": "科学和临床背景，包括待评价试验的预期用途与临床角色。",
+              "review_focus_en": "Check that the index test is described well enough to be repeated, including operator and equipment.",
+              "review_focus_zh": "核对待评价试验描述是否足以复现，包括操作者与设备。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "4",
+              "section": "Introduction",
+              "section_zh": "引言",
+              "requirement_en": "Study objectives and hypotheses.",
+              "requirement_zh": "研究目的与假设。",
+              "review_focus_en": "Check that the objective is specific, testable and matched to the primary analysis.",
+              "review_focus_zh": "核对研究目的是否具体、可检验，并与主要分析一一对应。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Methods",
+          "name_zh": "方法",
+          "item_count": 16,
+          "items": [
+            {
+              "number": "5",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Whether data collection was planned before the index test and reference standard were performed (prospective vs retrospective).",
+              "requirement_zh": "数据收集是否在待评价试验与参考标准实施之前即已规划（前瞻性与回顾性）。",
+              "review_focus_en": "Verify the reference standard is independent, applied to all participants and interpreted blind to the index test.",
+              "review_focus_zh": "核对参考标准是否独立、是否应用于全部受试者，并对 index test 结果设盲。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "6",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Eligibility criteria, including how participants were identified and whether they were recruited consecutively or randomly selected.",
+              "requirement_zh": "纳入排除标准，包括受试者的识别方式以及是否连续或随机纳入。",
+              "review_focus_en": "Check that eligibility criteria are operational, reproducible and applied before allocation or sampling.",
+              "review_focus_zh": "纳入排除标准应可操作、可复现，并在分配或抽样前应用。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "7",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Data collection: whether participants formed a single group or at least two groups defined by the reference standard (or another criterion).",
+              "requirement_zh": "数据收集：受试者构成单一组，还是按参考标准（或其他标准）定义的至少两组。",
+              "review_focus_en": "Verify the reference standard is independent, applied to all participants and interpreted blind to the index test.",
+              "review_focus_zh": "核对参考标准是否独立、是否应用于全部受试者，并对 index test 结果设盲。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "8",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Sources and methods of participant selection, and setting(s) where the data were collected.",
+              "requirement_zh": "受试者选择的来源与方法，以及数据收集场所。",
+              "review_focus_en": "Verify setting, recruitment window and follow-up dates are explicit enough to judge transportability.",
+              "review_focus_zh": "核对场所、招募窗口与随访日期，确保读者可判断结果的可迁移性。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "9",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Whether participants were identified in a single-centre or multicentre setting and the number and location of centres.",
+              "requirement_zh": "受试者来自单中心还是多中心，以及中心数量与地点。",
+              "review_focus_en": "Verify setting, recruitment window and follow-up dates are explicit enough to judge transportability.",
+              "review_focus_zh": "核对场所、招募窗口与随访日期，确保读者可判断结果的可迁移性。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "10",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "The index test, in sufficient detail to allow replication.",
+              "requirement_zh": "待评价试验的细节，足以复现。",
+              "review_focus_en": "Check that the index test is described well enough to be repeated, including operator and equipment.",
+              "review_focus_zh": "核对待评价试验描述是否足以复现，包括操作者与设备。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "11",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "The reference standard, in sufficient detail to allow replication; state whether it is considered the best available standard.",
+              "requirement_zh": "参考标准的细节，足以复现；说明其是否被视为现有最佳标准。",
+              "review_focus_en": "Verify the reference standard is independent, applied to all participants and interpreted blind to the index test.",
+              "review_focus_zh": "核对参考标准是否独立、是否应用于全部受试者，并对 index test 结果设盲。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "12a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Definition of and rationale for test positivity cut-offs or result categories of the index test, distinguishing prespecified from exploratory.",
+              "requirement_zh": "待评价试验阳性界值或结果分类的定义与理由，并区分预设与探索性。",
+              "review_focus_en": "Check whether cut-offs were prespecified and whether the same cut-off was used in all participants.",
+              "review_focus_zh": "核对阳性界值是否预设，以及是否在所有受试者中一致使用。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "12b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Definition of and rationale for test positivity cut-offs or result categories of the reference standard, distinguishing prespecified from exploratory.",
+              "requirement_zh": "参考标准阳性界值或结果分类的定义与理由，并区分预设与探索性。",
+              "review_focus_en": "Check whether cut-offs were prespecified and whether the same cut-off was used in all participants.",
+              "review_focus_zh": "核对阳性界值是否预设，以及是否在所有受试者中一致使用。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "13a",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Whether clinical information and index test results were available to the performers/readers of the reference standard.",
+              "requirement_zh": "参考标准的实施者/判读者是否可获得临床信息与待评价试验结果。",
+              "review_focus_en": "Verify the reference standard is independent, applied to all participants and interpreted blind to the index test.",
+              "review_focus_zh": "核对参考标准是否独立、是否应用于全部受试者，并对 index test 结果设盲。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "13b",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Whether clinical information and reference standard results were available to the performers/readers of the index test.",
+              "requirement_zh": "待评价试验的实施者/判读者是否可获得临床信息与参考标准结果。",
+              "review_focus_en": "Verify the reference standard is independent, applied to all participants and interpreted blind to the index test.",
+              "review_focus_zh": "核对参考标准是否独立、是否应用于全部受试者，并对 index test 结果设盲。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "14",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Methods for estimating or comparing measures of diagnostic accuracy, including the statistical methods and software used.",
+              "requirement_zh": "估计或比较诊断准确性指标的方法，包括所用统计方法与软件。",
+              "review_focus_en": "Require accuracy estimates with 95% CIs and the clinical spectrum in which they were obtained.",
+              "review_focus_zh": "要求给出准确性估计及 95% CI，并说明所在疾病谱。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "15",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "How indeterminate index test or reference standard results were handled.",
+              "requirement_zh": "如何处理待评价试验或参考标准的不确定结果。",
+              "review_focus_en": "Verify the reference standard is independent, applied to all participants and interpreted blind to the index test.",
+              "review_focus_zh": "核对参考标准是否独立、是否应用于全部受试者，并对 index test 结果设盲。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "16",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "How missing data on the index test and reference standard were handled.",
+              "requirement_zh": "如何处理待评价试验与参考标准的缺失数据。",
+              "review_focus_en": "Check the amount of missing data, the assumed mechanism and the handling method (complete case, MI, weighting).",
+              "review_focus_zh": "核对缺失比例、假设机制与处理方法（完整病例、多重插补、加权），并做敏感性分析。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "17",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Any analyses of variability in diagnostic accuracy, distinguishing prespecified from exploratory.",
+              "requirement_zh": "对诊断准确性变异性的任何分析，并区分预设与探索性。",
+              "review_focus_en": "Require accuracy estimates with 95% CIs and the clinical spectrum in which they were obtained.",
+              "review_focus_zh": "要求给出准确性估计及 95% CI，并说明所在疾病谱。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "18",
+              "section": "Methods",
+              "section_zh": "方法",
+              "requirement_en": "Intended sample size and how it was determined.",
+              "requirement_zh": "预期样本量及其确定方式。",
+              "review_focus_en": "Confirm the sample-size inputs (effect, alpha, power, variability, dropout) are all reported and reproducible.",
+              "review_focus_zh": "确认样本量参数（效应、α、把握度、变异、脱落）齐全且可复算，不能只给最终例数。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Results",
+          "name_zh": "结果",
+          "item_count": 8,
+          "items": [
+            {
+              "number": "19",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Flow of participants, using a diagram, including the number of participants at each stage.",
+              "requirement_zh": "受试者流程，使用流程图，包括各阶段人数。",
+              "review_focus_en": "Reconcile every number in the flow diagram with the tables; unexplained attrition is a common revision request.",
+              "review_focus_zh": "流程图各节点人数应与表格完全对账，无法解释的失访常被审稿人要求补充。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "20",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Baseline demographic and clinical characteristics of participants; at minimum report the distribution of the condition in the study population.",
+              "requirement_zh": "受试者的基线人口学与临床特征；至少报告目标疾病在研究人群中的分布。",
+              "review_focus_en": "Check baseline balance, denominators and whether standardised differences are reported for key confounders.",
+              "review_focus_zh": "核对基线均衡性、分母，以及关键混杂因素是否报告标准化差异。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "21a",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Distribution of severity of disease in those with the target condition.",
+              "requirement_zh": "目标疾病患者的疾病严重程度分布。",
+              "review_focus_en": "Check the disease spectrum and prevalence, since both drive predictive values and applicability.",
+              "review_focus_zh": "核对疾病谱与患病率，二者直接影响预测值与适用性。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "21b",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Distribution of alternative diagnoses in those without the target condition.",
+              "requirement_zh": "非目标疾病患者的替代诊断分布。",
+              "review_focus_en": "Check that every result has a denominator, an estimate and a measure of precision.",
+              "review_focus_zh": "核对每个结果是否都有分母、估计值与精确度。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "22",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Time interval and any treatment administered between index test and reference standard.",
+              "requirement_zh": "待评价试验与参考标准之间的时间间隔及所给予的任何治疗。",
+              "review_focus_en": "Verify the reference standard is independent, applied to all participants and interpreted blind to the index test.",
+              "review_focus_zh": "核对参考标准是否独立、是否应用于全部受试者，并对 index test 结果设盲。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "23",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Cross-tabulation of the index test results (or their distribution) by the results of the reference standard.",
+              "requirement_zh": "将待评价试验结果（或其分布）按参考标准结果交叉列表。",
+              "review_focus_en": "Verify the reference standard is independent, applied to all participants and interpreted blind to the index test.",
+              "review_focus_zh": "核对参考标准是否独立、是否应用于全部受试者，并对 index test 结果设盲。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "24",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Estimates of diagnostic accuracy and their precision (such as 95% confidence intervals).",
+              "requirement_zh": "诊断准确性估计值及其精确度（如 95% CI）。",
+              "review_focus_en": "Require an effect estimate with a 95% CI and a stated denominator, not only a P value.",
+              "review_focus_zh": "要求给出效应估计与 95% CI 及明确分母，不能只报 P 值。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "25",
+              "section": "Results",
+              "section_zh": "结果",
+              "requirement_en": "Any adverse events from performing the index test or the reference standard.",
+              "requirement_zh": "实施待评价试验或参考标准产生的任何不良事件。",
+              "review_focus_en": "Check that harms are reported per group with denominators, severity and relation to the intervention.",
+              "review_focus_zh": "核对不良事件是否按组、按分母、按严重程度及与干预的关系完整报告。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Discussion",
+          "name_zh": "讨论",
+          "item_count": 2,
+          "items": [
+            {
+              "number": "26",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Study limitations, including sources of potential bias, statistical uncertainty and generalisability.",
+              "requirement_zh": "研究局限性，包括潜在偏倚来源、统计不确定性与推广性。",
+              "review_focus_en": "Require limitations to address direction and magnitude of bias, not a generic list.",
+              "review_focus_zh": "局限性应说明偏倚的方向与大小，避免套话式罗列。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "27",
+              "section": "Discussion",
+              "section_zh": "讨论",
+              "requirement_en": "Implications for practice, including the intended use and clinical role of the index test.",
+              "requirement_zh": "对实践的意义，包括待评价试验的预期用途与临床角色。",
+              "review_focus_en": "Check that the index test is described well enough to be repeated, including operator and equipment.",
+              "review_focus_zh": "核对待评价试验描述是否足以复现，包括操作者与设备。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Other information",
+          "name_zh": "其他信息",
+          "item_count": 3,
+          "items": [
+            {
+              "number": "28",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Registration number and name of registry.",
+              "requirement_zh": "注册号与注册机构名称。",
+              "review_focus_en": "Confirm the registration number, registry name and whether the registry entry matches the reported methods.",
+              "review_focus_zh": "确认注册号、注册机构，并核对注册记录与论文方法是否一致。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "29",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Where the study protocol can be accessed.",
+              "requirement_zh": "研究方案的获取途径。",
+              "review_focus_en": "State where the full protocol (and statistical analysis plan) can be accessed and note any deviations.",
+              "review_focus_zh": "说明完整方案与统计分析计划的获取途径，并交代与方案的偏离。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            },
+            {
+              "number": "30",
+              "section": "Other information",
+              "section_zh": "其他信息",
+              "requirement_en": "Sources of funding and other support; role of funders.",
+              "requirement_zh": "资助与其他支持来源；资助者角色。",
+              "review_focus_en": "Verify funding sources, grant identifiers where allowed and the funder's role in design, analysis and reporting.",
+              "review_focus_zh": "核对资助来源、资助者角色及其对设计、分析与报告的影响。",
+              "links": {
+                "zh": "https://jikeyan.cn/checklists/stard/",
+                "en": "https://global.jikeyan.cn/en/checklists/stard/"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

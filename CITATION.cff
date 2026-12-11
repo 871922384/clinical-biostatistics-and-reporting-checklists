@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this methodology kit, please cite it as below."
+title: "Clinical Biostatistics & Reporting Checklists"
+abstract: "Open clinical research methodology kit: 6 reporting checklists (CONSORT/STROBE/PRISMA/STARD/CARE/TRIPOD, 204 items), 49 biostatistics decision rules with R and Python snippets, 120 bilingual glossary terms, 128 bilingual SCI writing patterns and 8 study protocol blueprints."
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-12"
+license: CC-BY-4.0
+repository-code: "https://github.com/871922384/clinical-biostatistics-and-reporting-checklists"
+url: "https://global.jikeyan.cn/en/"
+authors:
+  - name: "Investigo (极科研)"
+keywords:
+  - clinical research
+  - biostatistics
+  - reporting guidelines
+  - CONSORT
+  - STROBE
+  - PRISMA
+  - STARD
+  - CARE
+  - TRIPOD
+  - medical writing
+  - open science
+  - reproducible research
